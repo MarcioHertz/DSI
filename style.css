@@ -1,0 +1,429 @@
+/* Estilos Básicos */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Claro Padrão */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff; /* Fundo do Conteúdo Claro */
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+/* NOVIDADE: Opções de Acessibilidade */
+#accessibility-options {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+
+#accessibility-options h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.options-inline {
+    display: flex;
+    gap: 10px;
+}
+
+.option-btn {
+    padding: 10px 15px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.option-btn:hover {
+    background-color: #5a6268;
+}
+/* Fim NOVIDADE */
+
+/* Estilos do Formulário */
+.form-group {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+
+.form-group h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+/* Opções de Perguntas (Grid) */
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+}
+
+.options-grid label {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.options-grid label:hover {
+    background-color: #eaf3ff;
+}
+
+.options-grid input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: #28a745;
+    transform: scale(1.2);
+}
+
+/* Select, Input Numérico E INPUT DE TEMA */
+select, 
+input[type="number"],
+input[type="text"] { 
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+/* Botão de Geração */
+#generate-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 20px;
+}
+
+#generate-btn:hover {
+    background-color: #1e7e34;
+    transform: translateY(-1px);
+}
+
+/* Área de Resultados e feedback */
+#results {
+    margin-top: 30px;
+    padding: 15px;
+    border: 2px dashed #007bff;
+    border-radius: 8px;
+    min-height: 50px;
+    background-color: #e9f5ff;
+    text-align: left;
+}
+
+.loading { 
+    color: #007bff; 
+    text-align: center; 
+    font-size: 1.1em; 
+}
+
+.error { 
+    color: #dc3545; 
+    text-align: center; 
+    font-weight: bold; 
+}
+
+/* O quiz-container agora é a parte interna do quiz gerado */
+.quiz-container {
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.question-item { 
+    background-color: #fff; 
+    padding: 15px; 
+    border-radius: 8px; 
+    margin-bottom: 15px; 
+    border: 1px solid #e9ecef;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.question-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+/* Novo estilo para as opções (label) */
+.quiz-option {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.quiz-option:hover {
+    background-color: #f1f8ff;
+}
+
+.quiz-option input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #007bff;
+    transform: scale(1.1);
+}
+
+/* Estilos para Input de texto e textarea para as respostas abertas/fill the blank */
+.fill-input,
+textarea[name^="q"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+/* ESTILOS DE FEEDBACK DE VALIDAÇÃO */
+
+.feedback {
+    margin-top: 10px;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+/* Resposta Correta (item no geral) */
+.question-item.correct {
+    border: 2px solid #28a745;
+    background-color: #e6f7ee;
+}
+
+/* Resposta Incorreta (item no geral) */
+.question-item.incorrect {
+    border: 2px solid #dc3545;
+    background-color: #fceceb;
+}
+
+.question-item.unanswered {
+    border: 2px solid #ffc107;
+    background-color: #fff4e5;
+}
+
+/* Estilo para a opção correta após validação */
+.quiz-option.is-correct {
+    border: 2px solid #28a745 !important;
+    background-color: #d4edda !important;
+    font-weight: bold;
+}
+
+/* Estilo para a opção incorreta selecionada */
+.quiz-option.is-incorrect {
+    border: 2px solid #dc3545 !important;
+    background-color: #f8d7da !important;
+}
+
+/* Estilo para o botão de validação do quiz (AZUL) */
+#validate-quiz-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff; /* AZUL */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+#validate-quiz-btn:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+#validate-quiz-btn:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+
+/* Cartão de Sumário */
+.quiz-summary-card {
+    padding: 20px;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    background-color: #e9f5ff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.quiz-summary-card h3 {
+    color: #0056b3;
+    margin-top: 0;
+}
+
+.quiz-summary-card p {
+    margin: 5px 0;
+}
+
+.quiz-summary-card .pass {
+    color: #28a745;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.quiz-summary-card .fail {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+#restart-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.debug-btn { 
+    margin-top: 15px; 
+    padding: 8px; 
+    background-color: #6c757d; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    display: block; 
+    width: 100%;
+}
+
+/* =======================================
+   ESTILOS DO DARK MODE (MODO ESCURO)
+   ======================================= */
+body.dark-mode {
+    background-color: #121212; /* Fundo Escuro */
+    color: #e0e0e0; /* Texto Claro */
+}
+
+body.dark-mode .container {
+    background-color: #1e1e1e; /* Fundo do Conteúdo Escuro */
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode h1 {
+    color: #66b3ff; /* Azul Claro para Destaque */
+}
+
+body.dark-mode p {
+    color: #ccc;
+}
+
+body.dark-mode .form-group {
+    background-color: #2a2a2a;
+    border-color: #444;
+}
+
+body.dark-mode h2,
+body.dark-mode h4 {
+    color: #8ab4f8 !important; /* Texto mais claro para títulos */
+    border-color: #3e3e3e !important;
+}
+
+body.dark-mode #accessibility-options {
+     background-color: #2a2a2a;
+     border-color: #444;
+}
+
+
+body.dark-mode .options-grid label,
+body.dark-mode .quiz-option {
+    border-color: #555;
+    background-color: #333;
+    color: #e0e0e0;
+}
+
+body.dark-mode .options-grid label:hover,
+body.dark-mode .quiz-option:hover {
+    background-color: #444;
+}
+
+body.dark-mode select, 
+body.dark-mode input[type="number"],
+body.dark-mode input[type="text"],
+body.dark-mode .fill-input,
+body.dark-mode textarea { 
+    background-color: #333;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+body.dark-mode #results {
+    background-color: #2a2a2a;
+    border-color: #66b3ff;
+}
+
+body.dark-mode .question-item {
+    background-color: #333;
+    border-color: #444;
+}
+
+/* Manter Cores de Feedback (para contraste) */
+body.dark-mode .question-item.correct {
+    background-color: #1f3a2c; /* Verde escuro */
+}
+body.dark-mode .question-item.incorrect {
+    background-color: #3a1f26; /* Vermelho escuro */
+}
+body.dark-mode .quiz-option.is-correct {
+    background-color: #385b41 !important;
+}
+body.dark-mode .quiz-option.is-incorrect {
+    background-color: #5b3841 !important;
+}
+body.dark-mode .quiz-summary-card {
+    background-color: #2a2a2a;
+    border-color: #66b3ff;
+}

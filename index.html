@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Recursos Digitais - Quizz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ Gerador de Quizzes Digitais</h1>
+        <p>Defina as opções para o seu novo recurso digital.</p>
+
+        <section id="accessibility-options">
+            <h2>⚙️ Opções de Acessibilidade</h2>
+            <div class="options-inline">
+                <button id="toggle-dark-mode" class="option-btn">🌙 Ativar Modo Escuro</button>
+                <button id="toggle-narrator" class="option-btn">🔊 Ativar Narrador</button>
+            </div>
+        </section>
+        <form id="quiz-generator-form">
+            
+            <section class="form-group">
+                <h2>0. Tema do Recurso</h2>
+                <label for="quizTopic">Insira o tema ou conceito sobre o qual o quiz deve ser gerado:</label>
+                <input type="text" id="quizTopic" name="quizTopic" placeholder="Ex: Fotossíntese, Revolução Industrial, Programação Orientada a Objetos" required>
+            </section>
+            
+            <section class="form-group">
+                <h2>1. Tipo de Perguntas</h2>
+                <div class="options-grid">
+                    <label>
+                        <input type="checkbox" name="questionType" value="multipleOptions">
+                        Perguntas com número variável de opções
+                    </label>
+                    <label>
+                        <input type="checkbox" name="questionType" value="trueFalse">
+                        Perguntas de Verdadeiro ou Falso
+                    </label>
+                    <label>
+                        <input type="checkbox" name="questionType" value="associationGames">
+                        Jogos de associação (palavra-imagem, conceito-definição)
+                    </label>
+                    <label>
+                        <input type="checkbox" name="questionType" value="fillTheBlank">
+                        Junção de partes de palavras ou “fill the blank” inteligentes
+                    </label>
+                    <label>
+                        <input type="checkbox" name="questionType" value="aiOpenResponse">
+                        Perguntas que aceitam respostas abertas curtas geradas e corrigidas pela IA.
+                    </label>
+                    </div>
+            </section>
+
+            <section class="form-group">
+                <h2>2. Dificuldade (Grau de Ensino)</h2>
+                <select id="difficulty" name="difficulty" required>
+                    <option value="">-- Selecione o Grau --</option>
+                    <option value="1ciclo">1º Ciclo</option>
+                    <option value="2ciclo">2º Ciclo</option>
+                    <option value="3ciclo">3º Ciclo</option>
+                    <option value="secundario">Ensino Secundário</option>
+                    <option value="universidade">Universidade</option>
+                </select>
+            </section>
+
+            <section class="form-group">
+                <h2>3. Número de Questões</h2>
+                <label for="numQuestions">Quantas questões no total?</label>
+                <input type="number" id="numQuestions" name="numQuestions" min="1" max="50" value="10" required>
+            </section>
+
+            <button type="submit" id="generate-btn">Gerar Quizz</button>
+        </form>
+
+        <div id="results">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
